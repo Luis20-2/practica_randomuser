@@ -1,0 +1,24 @@
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centra vertical */
+  align-items: center;     /* centra horizontal */
+  height: 100vh;           /* ocupa toda la pantalla */
+  text-align: center;      /* centra texto */
+}
+.usuario {
+  display: flex;
+  align-items: center;      /* centra verticalmente */
+  gap: 20px;                /* espacio entre foto y texto */
+  justify-content: center;  /* centra todo horizontalmente */
+}
+
+.foto {
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;      /* esquinas redondeadas */
+}
+
+.info {
+  text-align: left;         /* texto alineado a la izquierda */
+}
